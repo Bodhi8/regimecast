@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regimecast"
+version = "0.1.0"
+description = "Regime-conditional stacked forecasting for spiky, regime-switching time series"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Brian James Curry", email = "brian@vector1.ai"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+gbm = ["lightgbm>=4.0"]
